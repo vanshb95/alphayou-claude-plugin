@@ -1,6 +1,6 @@
 {
   "name": "alphayou",
-  "description": "Smart money research: insider trading and insider buying (Form 4), 13F holdings of hedge funds and Hyperliquid wallets, with original sources and dates.",
+  "description": "Source-linked research on public filings: insider Form 4s, Congress disclosures, 13F fund holdings, SEC financials and public Hyperliquid wallets, with dates.",
   "owner": {
     "name": "AlphaYou, Inc.",
     "email": "info@alphayou.net"
@@ -9,7 +9,7 @@
     {
       "name": "alphayou",
       "source": "./",
-      "description": "Smart money research: insider trading and insider buying (Form 4), 13F holdings of hedge funds and Hyperliquid wallets. Read-only, no sign-in.",
+      "description": "Source-linked research on insider Form 4s, Congress disclosures, 13F fund holdings, SEC financials and public Hyperliquid wallets. Read-only, no sign-in.",
       "category": "finance"
     }
   ]
