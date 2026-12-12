@@ -1,6 +1,6 @@
 ---
 name: stock-research
-description: Use when the user asks for research, a deep dive, due diligence or an overview of a US stock, or compares two or three stocks. Examples are "research NVDA", "deep dive on AAPL", "what's going on with TSLA", "tell me about PLTR", "is MSFT a good stock", "NVDA vs AMD" and "what should I know before looking at SMCI". Combines who is buying or selling (insiders, Congress, 13F funds, top traders), the latest reported earnings and guidance, SEC financials, recent 8-K filings and the next announced earnings date through the AlphaYou connector, each with its date and source link. Research only: it gives the evidence and leaves the decision to the user.
+description: Use when the user asks for research, a deep dive, due diligence or an overview of a US stock, or compares two or three stocks. Examples are "research NVDA", "deep dive on AAPL", "what's going on with TSLA", "tell me about PLTR", "NVDA vs AMD" and "what filings has SMCI made this year". Combines who is buying or selling (insiders, Congress, 13F funds, top traders), the latest reported earnings and guidance, SEC financials, recent 8-K filings and the next announced earnings date through the AlphaYou connector, each with its date and source link. Research only: it gives the evidence and leaves the decision to the user.
 ---
 
 # Stock research

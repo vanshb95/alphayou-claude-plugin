@@ -1,6 +1,6 @@
 # AlphaYou for Claude
 
-Ask Claude about smart money: insider trading, insider buying, 13F holdings of hedge funds, or Hyperliquid wallets. Answers retain original sources, dates and coverage limits.
+Ask Claude about public filings: insider Form 4s, Congress disclosures, 13F holdings of hedge funds, or public Hyperliquid wallets. Answers keep the original sources, dates and coverage limits.
 
 ## Install
 
